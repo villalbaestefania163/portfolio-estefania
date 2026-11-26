@@ -1,0 +1,165 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFBDCB;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+header {
+    background: linear-gradient(135deg, #FF7392, #FF96AD);
+    text-align: center;
+    padding: 70px 20px;
+    border-bottom: 2px solid #FF7392;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #000000;
+}
+
+header span {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 7px 18px;
+    border: 1px solid #ffffff;
+    border-radius: 20px;
+    color: #ffffff;
+}
+
+nav {
+    background-color: #FF96AD;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+nav a:hover {
+    color: #000000;
+}
+
+section {
+    padding: 45px 0;
+}
+
+h2 {
+    color: #000000;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #000000;
+    padding-bottom: 10px;
+}
+
+.presentacion p {
+    color: #000000;
+}
+
+.card {
+    background-color: #FF7392;
+    border: 1px solid #000000;
+    border-radius: 14px;
+    padding: 25px;
+    margin-bottom: 30px;
+}
+
+.card h3 {
+    color: #ffffff;
+    margin: 10px 0;
+}
+
+.card p {
+    color: #000000;
+    margin-bottom: 20px;
+}
+
+.tag {
+    color: #faf8f8;
+    background-color: #FF96AD;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.card h4 {
+    margin-bottom: 10px;
+}
+
+video {
+    width: 100%;
+    max-height: 400px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.botones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.botones a,
+button {
+    background-color: #FF96AD;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    border: none;
+    border-radius: 7px;
+    padding: 11px 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.botones a:hover,
+button:hover {
+    background-color: #000000;
+}
+
+
+
+footer {
+    background-color: #FF96AD;
+    text-align: center;
+    padding: 25px;
+    color: #000000;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 26px;
+    }
+
+    nav a {
+        margin: 5px;
+        display: inline-block;
+    }
+
+    .botones {
+        flex-direction: column;
+    }
+
+    .botones a {
+        text-align: center;
+    }
+}
